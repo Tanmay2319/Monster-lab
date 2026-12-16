@@ -1,0 +1,6 @@
+{
+  "name": "Monster Lab: Ultimate Creature Creator",
+  "description": "Futuristic creature creator and battle game. Design modular beasts, master elemental superpowers, train, and battle in local 2-player combat.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
